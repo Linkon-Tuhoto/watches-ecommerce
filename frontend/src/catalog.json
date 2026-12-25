@@ -1,0 +1,11 @@
+{
+  "currency": "USD",
+  "products": [
+    { "id": "tide", "name": "The Tide", "price": 420, "detail": "Steel · midnight dial · navy leather",
+      "story": "The everyday one. A cool steel case around a deep blue dial, with a single orange seconds hand so you can find the time in a glance." },
+    { "id": "dune", "name": "The Dune", "price": 460, "detail": "Rose gold · ivory dial · tan leather",
+      "story": "The warm one. Rose-toned case, ivory dial and tan leather that sits well with linen, denim or a suit." },
+    { "id": "ember", "name": "The Ember", "price": 480, "detail": "Black steel · black dial · black leather",
+      "story": "The quiet one. Matte black from bezel to buckle, broken only by orange on the hands and crown." }
+  ]
+}
