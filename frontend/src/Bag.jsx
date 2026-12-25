@@ -32,7 +32,7 @@ export default function Bag({ cart, onClose }) {
       setDone(data)
       cart.clear()
     } catch (err) {
-      // only show our own messages; network and parse errors get a plain sentence
+    
       setError(err instanceof TypeError || err instanceof SyntaxError ? 'We could not reach the shop. Your order was not placed.' : err.message)
     } finally {
       setBusy(false)
